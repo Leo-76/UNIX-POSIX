@@ -4,6 +4,18 @@ UNIX V6 et V7 (PDP-11) qui tournent **dans le simulateur SIMH 3.9-0**, lui-même
 
 Ce dépôt est privé. Il contient les scripts de test, les captures réelles et les résultats. L'image disque est en release privée.
 
+## Aperçu
+
+UNIX V6 (`login: root`, `ls`) dans SIMH sur le noyau hybride, SIMH Darwin :
+
+![UNIX V6 sous SIMH sur le noyau hybride](captures/v6-simh-darwin/u3.png)
+
+UNIX V7 (`Boot`, `hp(0,0)unix`, `login: root`, `ls`), SIMH Darwin :
+
+![UNIX V7 sous SIMH sur le noyau hybride](captures/v7-simh-darwin/v4.png)
+
+Captures réelles, prises par `screendump` du moniteur QEMU, sans retouche.
+
 ## Ce qui est démontré
 
 Trois essais, sans fenêtre, sur des copies de l'image `img-unix` (QEMU, `-accel hvf`, 4 Go, 1 CPU) :
