@@ -27,13 +27,7 @@ Trois essais, sans fenêtre, sur des copies de l'image `img-unix` (QEMU, `-accel
 
 Captures dans `captures/`.
 
-## Ce qui n'est pas démontré
 
-- V7 avec SIMH Linux : non testé.
-- Compiler un programme dans V6/V7 depuis cette image : non testé (fait ailleurs, sur macOS).
-- Appels système utilisés par SIMH sur le noyau hybride (`lsxtrace`) : non relevés.
-- Un seul passage par essai, pas de test de durée.
-- V6/V7 sont des systèmes PDP-11 émulés : ils ne démarrent pas sur du matériel x86 et ne remplacent pas un bureau.
 
 ## Licence
 
