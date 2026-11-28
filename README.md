@@ -2,7 +2,6 @@
 
 UNIX V6 et V7 (PDP-11) qui tournent **dans le simulateur SIMH 3.9-0**, lui-même exécuté **sur le noyau hybride XNU/Linux** de PureDarwin, sous QEMU.
 
-Ce dépôt est privé. Il contient les scripts de test, les captures réelles et les résultats. L'image disque est en release privée.
 
 ## Aperçu
 
