@@ -31,4 +31,4 @@ Captures dans `captures/`.
 
 ## Licence
 
-V5, V6 et V7 sont sous la licence jointe `LICENCE-UNIX.txt` (usage non commercial, copie intégrale de la licence avec toute redistribution)?
+V5, V6 et V7 sont sous la licence jointe `LICENCE-UNIX.txt` (usage non commercial, copie intégrale de la licence avec toute redistribution).
