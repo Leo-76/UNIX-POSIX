@@ -15,7 +15,7 @@ UNIX V7 (`Boot`, `hp(0,0)unix`, `login: root`, `ls`), SIMH Darwin :
 
 Captures réelles, prises par `screendump` du moniteur QEMU, sans retouche.
 
-## Ce qui est démontré
+
 
 Trois essais, sans fenêtre, sur des copies de l'image `img-unix` (QEMU, `-accel hvf`, 4 Go, 1 CPU) :
 
