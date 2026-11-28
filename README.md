@@ -26,7 +26,7 @@ Trois essais, sans fenêtre, sur des copies de l'image `img-unix` (QEMU, `-accel
 | SIMH Linux (ELF statique) + V6 | idem avec `pdp11.linux-x86_64` | identique. Message `set cpu idle` : « Command not allowed » (sans conséquence) |
 | SIMH Darwin + V7 | `boot`, `hp(0,0)unix`, Ctrl-D, `root`, `root`, `ls` | `mem = 2020544`, `login:`, `Password:`, `ls` affiche `bin boot dev etc lib nunix unix usr…` |
 
-Captures dans `captures/`. Scripts dans `tests/` (`unix.py` V6 Darwin, `unix2.py` V6 Linux, `unix3.py` V7).
+Captures dans `captures/`.
 
 ## Ce qui n'est pas démontré
 
